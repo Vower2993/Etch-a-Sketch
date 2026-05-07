@@ -1,0 +1,28 @@
+.case{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px;
+    
+}
+.sqr{
+    background-color: brown;
+    border: 1px solid black;
+    flex: 1;
+    aspect-ratio: 1/1;
+}
+
+.vert{
+    display: flex;
+    width:100% ;
+
+}
+
+#btn{
+    background-color: lightgreen;
+    border: 0px solid black;
+    padding: 5px;
+    margin-bottom: 10px;
+    font-size: medium;
+    font-weight: bold;
+}
